@@ -17,12 +17,17 @@ I had created this test suite to run the scripts automatically and show the past
 This Test suite has two distinct parts.
 First is a C# application, a test harness.
 
+![Test Harness](https://github.com/AshishLS/SikuliTestSuite/blob/master/CSharpApp.JPG)
+
 Once we load appropriate paths in this app, it will give user list of tests and can run the tests single or multiple times.
 It creates a report of passed and failed tests.
 
 The second and most important part is the Sikuli package itself.
 This package is standard one available on Sikuli website.
 It contains the IDE and also Jython runtimes to run the tests.
+
+![SikuliX IDE](https://github.com/AshishLS/SikuliTestSuite/blob/master/SikuliXIDE.JPG)
+
 This package is stand-alone and does not rely on C# application at all.
 
 ## How to use this Suite.
